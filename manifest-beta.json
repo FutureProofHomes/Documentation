@@ -1,15 +1,15 @@
 {
   "name": "ESPHome Beta Firmware for satellite1",
-  "version": "v0.2.1-beta.0",
+  "version": "v0.2.2-beta.0",
   "new_install_prompt_erase": true,
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "ota": {
         "path": "assets/firmware/esphome/beta/satellite1.ota.bin",
-        "md5": "7c4a029dd87c357c6a4c936fb48abc80",
-        "summary": "v0.2.1-beta.0 updates Satellite1 to ESPHome 2026.7.3, adopting newly upstreamed audio, Sendspin, and PCM5122 support while improving compatibility with the latest ESP-IDF toolchain.",
-        "release_url": "https://github.com/FutureProofHomes/Satellite1-ESPHome/releases/tag/v0.2.1-beta.0/"
+        "md5": "6fa431a0dadddcf2b438be00144ec5a4",
+        "summary": "This release improves the Sat1\u2019s ability to hear its surroundings by utilizing all four microphones with optimized gain levels, delivering better room audio awareness and establishing the foundation for future Direction of Arrival (DoA) and beamforming enhancements. It also adds support for the latest ESPHome and Music Assistant/Sendspin protocols, along with cleaner logs for easier troubleshooting and debugging.\r\n\r\nBuilt with ESPHome `2026.10.2`.",
+        "release_url": "https://github.com/FutureProofHomes/Satellite1-ESPHome/releases/tag/v0.2.2-beta.0/"
       },
       "parts": [
         {
