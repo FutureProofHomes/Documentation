@@ -1,15 +1,15 @@
 {
   "name": "ESPHome Beta Firmware for satellite1",
-  "version": "v0.2.2-beta.0",
+  "version": "v0.2.2-beta.1",
   "new_install_prompt_erase": true,
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "ota": {
         "path": "assets/firmware/esphome/beta/satellite1.ota.bin",
-        "md5": "6fa431a0dadddcf2b438be00144ec5a4",
-        "summary": "This release improves the Sat1\u2019s ability to hear its surroundings by utilizing all four microphones with optimized gain levels, delivering better room audio awareness and establishing the foundation for future Direction of Arrival (DoA) and beamforming enhancements. It also adds support for the latest ESPHome and Music Assistant/Sendspin protocols, along with cleaner logs for easier troubleshooting and debugging.\r\n\r\nBuilt with ESPHome `2026.10.2`.",
-        "release_url": "https://github.com/FutureProofHomes/Satellite1-ESPHome/releases/tag/v0.2.2-beta.0/"
+        "md5": "dee5eea6e515a6d27e266216ee23518a",
+        "summary": "This beta fixes an XMOS crash by reducing audio pipeline memory use in the bundled XMOS firmware (v1.1.0-beta.2). It also makes interrupted XMOS recovery more reliable, adds a persistent ambient light calibration control in Home Assistant, and fixes Celsius and Fahrenheit conversion for the temperature offset.",
+        "release_url": "https://github.com/FutureProofHomes/Satellite1-ESPHome/releases/tag/v0.2.2-beta.1/"
       },
       "parts": [
         {

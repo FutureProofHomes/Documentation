@@ -1,0 +1,22 @@
+{
+  "name": "ESPHome Beta Firmware for satellite1",
+  "version": "v0.2.2-beta.1",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "ota": {
+        "path": "assets/firmware/esphome/beta/satellite1.ota.bin",
+        "md5": "dee5eea6e515a6d27e266216ee23518a",
+        "summary": "This beta fixes an XMOS crash by reducing audio pipeline memory use in the bundled XMOS firmware (v1.1.0-beta.2). It also makes interrupted XMOS recovery more reliable, adds a persistent ambient light calibration control in Home Assistant, and fixes Celsius and Fahrenheit conversion for the temperature offset.",
+        "release_url": "https://github.com/FutureProofHomes/Satellite1-ESPHome/releases/tag/v0.2.2-beta.1/"
+      },
+      "parts": [
+        {
+          "path": "assets/firmware/esphome/beta/satellite1.factory.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
