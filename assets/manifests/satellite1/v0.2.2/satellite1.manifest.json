@@ -1,0 +1,22 @@
+{
+  "name": "ESPHome Firmware for Satellite1-Core-Board",
+  "version": "v0.2.2",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "ota": {
+        "path": "assets/firmware/esphome/production/satellite1.ota.bin",
+        "md5": "52fd474f37a7fe68d51c672468a5242e",
+        "summary": "Satellite1 ESPHome v0.2.2 brings the v0.2.2 beta series to stable. Compared with v0.2.1, it improves voice capture with four-microphone echo cancellation, makes XMOS updates more resilient to interruptions, and adds ambient-light calibration in Home Assistant. It is built with ESPHome **2026.10.2** and bundles [XMOS **v1.1.0**](https://github.com/FutureProofHomes/Satellite1-XMOS/releases/tag/v1.1.0).",
+        "release_url": "https://github.com/FutureProofHomes/Satellite1-ESPHome/releases/tag/v0.2.2/"
+      },
+      "parts": [
+        {
+          "path": "assets/firmware/esphome/production/satellite1.factory.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
