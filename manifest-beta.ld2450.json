@@ -1,15 +1,15 @@
 {
   "name": "ESPHome Beta Firmware for satellite1",
-  "version": "v0.3.0-beta.0",
+  "version": "v0.3.0-beta.1",
   "new_install_prompt_erase": true,
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "ota": {
         "path": "assets/firmware/esphome/beta/satellite1.ota.bin",
-        "md5": "9a613f21dd4385a396db87203098c7d2",
-        "summary": "Satellite1 ESPHome `v0.3.0-beta.0` adds **wired Ethernet/PoE** to support our upcoming PoE Shoe board. It also adds **EQ profiles to support our original red crossover and upcoming black crossover board**. Satellite1 automatically selects Ethernet or Wi-Fi and can recover when the Ethernet cable is unplugged and reconnected. This beta also bundles [XMOS `v1.2.0-beta.0`](https://github.com/FutureProofHomes/Satellite1-XMOS/releases/tag/v1.2.0-beta.0) and fixes intermittent XMOS communication failures.",
-        "release_url": "https://github.com/FutureProofHomes/Satellite1-ESPHome/releases/tag/v0.3.0-beta.0/"
+        "md5": "a840ca4fd1c905c4eeb6afe3f4d7e381",
+        "summary": "Satellite1 ESPHome `v0.3.0-beta.1` builds on [beta.0](https://github.com/FutureProofHomes/Satellite1-ESPHome/releases/tag/v0.3.0-beta.0) with fewer sensor updates in Home Assistant. The **Network Interface** diagnostic no longer polls every two seconds, and temperature, humidity, and ambient light readings now filter out small fluctuations.",
+        "release_url": "https://github.com/FutureProofHomes/Satellite1-ESPHome/releases/tag/v0.3.0-beta.1/"
       },
       "parts": [
         {
