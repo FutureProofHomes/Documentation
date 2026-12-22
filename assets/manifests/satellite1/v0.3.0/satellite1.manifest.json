@@ -1,0 +1,22 @@
+{
+  "name": "ESPHome Firmware for Satellite1-Core-Board",
+  "version": "v0.3.0",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "ota": {
+        "path": "assets/firmware/esphome/production/satellite1.ota.bin",
+        "md5": "987a1b64c51e4da4bee791387296a805",
+        "summary": "This release adds **wired Ethernet and PoE support**, introduces **EQ profiles for both crossover board generations**, improves XMOS communication reliability, and reduces unnecessary sensor updates in Home Assistant.",
+        "release_url": "https://github.com/FutureProofHomes/Satellite1-ESPHome/releases/tag/v0.3.0/"
+      },
+      "parts": [
+        {
+          "path": "assets/firmware/esphome/production/satellite1.factory.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
